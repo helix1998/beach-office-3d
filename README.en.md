@@ -53,3 +53,7 @@ Keywords: virtual office for AI agents · 3D agent office dashboard · Muse spac
 **Official Muse?** No. Independent personal project, not affiliated with or endorsed by Meta or Muse.
 
 Created by Tan (@helix1998) — Beach Office 3D. Sibling project: Helix Beach OS.
+
+## Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=helix1998/beach-office-3d&type=Date)](https://star-history.com/#helix1998/beach-office-3d&Date)

@@ -51,3 +51,7 @@
 **Muse 공식인가요?** 아닙니다. Meta 및 Muse와 무관한 개인 프로젝트입니다.
 
 Created by Tan (@helix1998) — Beach Office 3D. 자매 프로젝트: Helix Beach OS.
+
+## 스타 히스토리
+
+[![Star History Chart](https://api.star-history.com/svg?repos=helix1998/beach-office-3d&type=Date)](https://star-history.com/#helix1998/beach-office-3d&Date)

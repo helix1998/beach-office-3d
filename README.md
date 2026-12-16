@@ -72,3 +72,7 @@
 - [COMMERCIAL.md](COMMERCIAL.md)：商业授权说明。
 
 Created by Tan (@helix1998) — Beach Office 3D。姊妹项目：Helix Beach OS（Muse空间沙滩皮肤与空间玩法）。
+
+## 星标增长
+
+[![Star History Chart](https://api.star-history.com/svg?repos=helix1998/beach-office-3d&type=Date)](https://star-history.com/#helix1998/beach-office-3d&Date)
