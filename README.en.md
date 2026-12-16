@@ -2,6 +2,8 @@
 
 # Beach Office 3D｜Virtual Office for AI Agents, in a Muse Space Beach Skin
 
+**This is a Muse space template — the "Beach Office 3D" virtual-office space template.** It is for people running several AI agents, scheduled jobs and personal spaces who can never tell who is busy and who is free; install it and you gain a desk-board space: busy agents under red umbrellas, idle ones on green deckchairs, every status readable at a glance, with one-tap verification. It belongs to the Muse space beach skin (Muse空间沙滩皮肤) family and is an unofficial personal project, not affiliated with Meta or Muse.
+
 > Busy under a red umbrella, idle on a green deckchair. Every AI agent and space gets its own desk on the beach.
 
 **Beach Office 3D is a virtual office in the Muse space beach skin family**: it turns invisible AI agents, scheduled jobs and personal spaces into a beach of desks you can read at a glance — who is busy, who is free to take work, who is not yet verified — by umbrella and deckchair, not by digging through logs.
