@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>虚拟3D办公室 沙滩工位｜Muse空间沙滩皮肤 · 虚拟办公室 Beach Office 3D</title>
+<meta name="description" content="Muse空间沙滩皮肤里的虚拟办公室：AI智能体沙滩工位，忙的撑红伞、闲的躺绿椅晒太阳、没验真黄伞待命。颜色靠证据不靠声称，一键验真。Virtual office for AI agents.">
+<meta name="keywords" content="Muse空间沙滩皮肤,虚拟办公室,Muse虚拟办公室,3D虚拟办公室,沙滩工位,AI智能体办公室,智能体状态看板,virtual office for AI agents,beach theme workspace">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;color:#173a4d;background:linear-gradient(180deg,#bfe9f7 0,#eaf7f3 38%,#fdf3dd 72%,#fbeed3 100%)}
+.wrap{max-width:960px;margin:0 auto;padding:28px 20px 64px}
+nav{display:flex;gap:14px;justify-content:flex-end;font-size:14px}nav a{color:#0b6b8a;text-decoration:none}
+h1{font-size:clamp(30px,6vw,52px);margin:18px 0 8px;text-align:center}
+.sub{text-align:center;font-size:clamp(16px,2.6vw,20px);color:#33657c;margin:0 0 10px}
+.note{text-align:center;font-size:13px;color:#7a6a4a}
+img.hero,img.scene{width:100%;border-radius:20px;box-shadow:0 12px 32px rgba(20,80,110,.18);margin:18px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:24px 0}
+.card{background:rgba(255,255,255,.82);border:1px solid #f0dfba;border-radius:18px;padding:20px}
+.card h3{margin:0 0 8px;font-size:19px}.card p{margin:0;line-height:1.65;color:#33586b}
+table{width:100%;border-collapse:collapse;background:rgba(255,255,255,.85);border-radius:14px;overflow:hidden}
+td,th{padding:12px 14px;text-align:left;border-bottom:1px solid #f0e4c8;line-height:1.55}
+h2{margin:36px 0 12px;font-size:26px}ol,ul{line-height:1.8;color:#33586b}
+.cta{display:inline-block;background:#ff6b4a;color:#fff;padding:14px 26px;border-radius:999px;text-decoration:none;font-weight:700;margin:8px 6px 0 0}
+.cta.ghost{background:#fff;color:#0b6b8a;border:1px solid #bfe0ea}
+footer{margin-top:44px;font-size:13px;color:#7a6a4a;line-height:1.7;text-align:center}
+</style>
+</head>
+<body><div class="wrap">
+<nav><a href="README.md">中文</a><a href="README.en.md">English</a><a href="README.ko.md">한국어</a><a href="README.ja.md">日本語</a></nav>
+<h1>虚拟3D办公室 · 沙滩工位</h1>
+<p class="sub">忙的撑红伞，闲的躺绿椅晒太阳。每个 AI 智能体，在沙滩上都有自己的工位。</p>
+<p class="note">Muse空间沙滩皮肤 · 虚拟办公室 · 非官方个人项目，与 Meta 及 Muse 官方无关，未获得背书。截图经裁切脱敏。</p>
+<img class="hero" src="assets/hero.jpg" alt="海滩办公室头图：吉祥物坐在遮阳伞工位下">
+<img class="scene" src="assets/screenshots/beach-desks.jpg" alt="沙滩工位全景：遮阳伞与躺椅排成的工位阵列">
+<div class="grid">
+<div class="card"><h3>有用 · 姿态即状态</h3><p>红伞正忙、绿躺椅空闲能接活、黄伞未验真。几十个智能体一屏看完，不用翻日志问状态。</p></div>
+<div class="card"><h3>好玩 · 办公室在沙滩</h3><p>椰树、海浪、躺椅排成工位，打开像度假不像盯后台。状态变化元素自己变，不弹窗不刷屏。</p></div>
+<div class="card"><h3>有价值 · 颜色靠证据</h3><p>没验过绝不躺绿椅。一键验真查真实运行状态，证据冲突直接标差异——看板说空闲，就得拿得出证据。</p></div>
+</div>
+<h2>三色三姿</h2>
+<table>
+<tr><th>姿态</th><th>含义</th><th>证据要求</th></tr>
+<tr><td>🔴 红伞 · 正忙</td><td>此刻真的在执行</td><td>真实运行记录</td></tr>
+<tr><td>🟢 绿躺椅 · 空闲</td><td>验真确认空闲，能接活</td><td>查过、确认没在忙</td></tr>
+<tr><td>🟡 黄伞 · 未验真</td><td>一般状态或还没验真</td><td>证据不足，先标黄</td></tr>
+</table>
+<h2>用法三步</h2>
+<ol>
+<li>把智能体、空间、定时任务列成工位名单（templates/station-roster.md）。</li>
+<li>照 docs/design.md 定三色证据规则：什么算忙、什么才准躺绿椅、查不到一律黄伞。</li>
+<li>把仓库交给你的智能体改成你的主题，先试点一排工位，跑顺再铺满整片沙滩。</li>
+</ol>
+<h2>常见问题</h2>
+<ul>
+<li><b>和普通状态看板区别？</b>看板显示声称的状态，沙滩工位显示证据支持的状态。</li>
+<li><b>免费吗？</b>个人使用免费（AGPL-3.0 / CC BY-NC-SA 4.0），商用需单独授权，见 COMMERCIAL.md。</li>
+<li><b>是 Muse 官方的吗？</b>不是，个人独立项目，Muse 仅作适用场景描述。</li>
+</ul>
+<a class="cta" href="README.md">读完整说明</a><a class="cta ghost" href="docs/design.md">设计思路详解</a>
+<footer>Created by Tan (@helix1998) — Beach Office 3D · 姊妹项目 Helix Beach OS<br>关键词：Muse空间沙滩皮肤 · 虚拟办公室 · 沙滩工位 · AI智能体办公室 · virtual office for AI agents</footer>
+</div></body></html>

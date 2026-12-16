@@ -1,0 +1,21 @@
+# 虚拟3D办公室 沙滩工位（Beach Office 3D）
+
+> Muse空间沙滩皮肤里的虚拟办公室：把 AI 智能体、个人空间与定时任务变成沙滩工位——忙的撑红伞，闲的躺绿椅晒太阳，没验真的黄伞待命。颜色靠证据，不靠声称。
+
+非官方个人项目，与 Meta 及 Muse 官方无关，未获得背书。个人使用免费（代码与模板 AGPL-3.0，文档与自有设计 CC BY-NC-SA 4.0），闭源或商业使用需单独授权。
+
+## 核心卖点
+- 姿态即状态：红伞正忙、绿躺椅空闲能接活、黄伞一般/未验真，一眼看懂几十个智能体谁忙谁闲。
+- 颜色靠证据：一键验真查真实运行状态，没验过绝不躺绿椅，证据冲突标差异记录。
+- 用 AI 不再焦虑，而是舒适：办公室搬到沙滩，椰树海浪躺椅，打开像度假不像盯后台。
+- English: A virtual office for AI agents — busy under a red beach umbrella, idle on a green deckchair, unverified under a yellow one. Status by evidence, not by claim.
+- 한국어: AI 에이전트를 위한 가상 오피스 — 바쁘면 빨간 파라솔, 한가하면 초록 선베드, 미검증이면 노란 파라솔. 상태는 주장이 아닌 증거로.
+- 日本語: AIエージェントのためのバーチャルオフィス——忙しければ赤いパラソル、空いていれば緑のデッキチェア、未検証は黄色いパラソル。状態は主張ではなく証拠で。
+
+## 文档
+- README.md：卖点、机制、用法三步、常见问题（另有 English / 한국어 / 日本語）。
+- docs/design.md：设计思路详解（三色证据规则、验真流程、名单对齐、视觉交互）。
+- templates/：工位名单模板与验真提示词模板。examples/：虚构示例。TOPICS.md：仓库标签建议。COMMERCIAL.md：商业授权。
+
+## 关键词
+Muse空间沙滩皮肤、虚拟办公室、Muse虚拟办公室、3D虚拟办公室、沙滩工位、AI智能体办公室、智能体状态看板、个人 AI 工作台、virtual office for AI agents、3D agent office dashboard、beach theme workspace、Muse space beach skin、AI 에이전트 가상 오피스、AIエージェント バーチャルオフィス。
